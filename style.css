@@ -1,0 +1,132 @@
+/* إعدادات عامة لتصفير الأبعاد وتحديد الخط */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* خلفية متدرجة الألوان عصرية ومريحة للعين */
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* تأثير البطاقة الزجاجية (Glassmorphism) */
+.profile-card {
+    background: rgba(255, 255, 255, 0.05); /* خلفية بيضاء شفافة جداً */
+    backdrop-filter: blur(15px); /* تأثير ضبابي قوي للخلفية وراء الزجاج */
+    -webkit-backdrop-filter: blur(15px); /* لدعم متصفح سفاري */
+    border: 1px solid rgba(255, 255, 255, 0.15); /* حدود رفيعة بيضاء شفافة تحاكي حافة الزجاج */
+    border-radius: 24px; /* حواف دائرية ناعمة وعصرية */
+    padding: 35px 25px;
+    max-width: 360px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); /* ظلال ناعمة لإعطاء عمق للبطاقة */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* تأثير حركة لطيف عند تمرير الماوس فوق البطاقة */
+.profile-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.25); /* تزيد إضاءة الحواف قليلاً عند الحركية */
+}
+
+/* تنسيق حاوية الصورة */
+.profile-figure {
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+/* تنسيق الصورة الشخصية */
+.profile-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%; /* جعل الصورة دائرية تماماً */
+    object-fit: cover; /* حماية أبعاد الصورة من التمدد */
+    border: 3px solid rgba(255, 255, 255, 0.4); /* إطار أبيض شفاف حول الصورة */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* تنسيق الاسم */
+.profile-name {
+    color: #ffffff; /* لون أبيض ناصع ليبرز فوق الخلفية الغامقة */
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* تنسيق الوصف النصي */
+.profile-description {
+    color: #e0e6ed; /* لون أبيض رمادي مريح للقراءة */
+    font-size: 0.95rem;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+/* تمييز جملة "طالب في تكنولوجيا التعليم" بلون مضيء يتناسق مع الخلفية الزجاجية */
+.highlight {
+    color: #4fc3f7; /* لون أزرق سماوي مضيء ويجذب الانتباه */
+    font-weight: 500;
+}
+/* تنسيق زر التبديل الجديد */
+.toggle-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: #ffffff;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+/* ---------------------------------------------------- */
+/* ألوان الوضع الفاتح (تُطبق عندما تضيف جافا سكريبت الكلاس للـ body) */
+/* ---------------------------------------------------- */
+
+body.light-mode {
+    /* خلفية متدرجة فاتحة ومريحة */
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+}
+
+body.light-mode .profile-card {
+    background: rgba(255, 255, 255, 0.4); /* زجاج داكن أو أكثر وضوحاً في الإضاءة */
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+}
+
+body.light-mode .profile-name {
+    color: #1a2a3a; /* اسم داكن ليتناسب مع الخلفية الفاتحة */
+}
+
+body.light-mode .profile-description {
+    color: #4a5568; /* وصف داكن */
+}
+
+body.light-mode .highlight {
+    color: #0288d1; /* تعديل لون التمييز ليناسب الخلفية الفاتحة */
+}
+
+body.light-mode .toggle-btn {
+    background: rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    color: #1a2a3a;
+}
+
+body.light-mode .toggle-btn:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
